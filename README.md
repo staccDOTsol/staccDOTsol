@@ -1,75 +1,43 @@
-# staccDOTsol
+### Jarett Dunn (`@STACCoverflow`)
 
-Retrieval, micropayments, and the plumbing between them. Mostly Solana and Rust,
-mostly things that had to work on mainnet before I'd write about them.
+> *"I am abandoning my contempt prior to investigation. We are now investigating."*
 
----
+Six years shipping working proofs across local open-weight AI, formal verification (Lean 4), Bitcoin-derived cryptographic rails, and DeFi market structure.
 
-### openzoo — pay-per-call inference, no account
-
-[`openzoo.fun`](https://openzoo.fun) · [`npm i openzoo`](https://www.npmjs.com/package/openzoo) · [openzoo](https://github.com/staccDOTsol/openzoo)
-
-~435 models behind one OpenAI-compatible endpoint. No API key, no signup, no
-subscription — each call settles over [x402](https://x402.accrue.fund) from a local
-burner wallet, on Solana, Base, or Robinhood Chain. `npx openzoo` starts a proxy on
-`localhost:8402/v1` and an MCP server; point Cursor or Claude Code at it and the
-per-call payment is invisible.
-
-The interesting part isn't the payments, it's what sits in front of the models.
-
-### leCore — bind a corpus once, then ask it anything
-
-[leCore](https://github.com/staccDOTsol/leCore) · [benches.openzoo.fun](https://benches.openzoo.fun)
-
-Holographic memory as a retrieval layer. A document gets bound once; every later
-question reads a few thousand tokens of it instead of re-sending the whole thing.
-That turns "this corpus doesn't fit in the context window" into a pricing question
-rather than an architecture one — and re-asking a bound corpus is close to free.
-
-Benchmarks are published with their methodology and their failures. When a headline
-number turned out to be wrong — a 41.5% figure that was really 32.7% under honest
-conditions — the site says so, with the reproduction. A benchmark you can't falsify
-isn't a benchmark.
-
-### token-wrap++ — wrapped tokens that accrue
-
-[token-wrap-](https://github.com/staccDOTsol/token-wrap-) *(GitHub ate the plusses)*
-
-SPL's `token-wrap` is strictly 1:1 — a format shim between SPL and Token-2022, unable
-to express reserves growing. This fork makes the wrapped mint a **share of a pool**
-instead: `shares = assets · supply / reserves`. Token-2022's transfer-fee extension
-withholds on transfer, harvest is permissionless, and burning the harvest drops supply
-— so NAV rises with no custom fee logic at all.
-
-Rewritten on [Pinocchio](https://github.com/anza-xyz/pinocchio) for compute budget.
-Every rounding decision favours the pool, never the caller, because the other
-direction is the classic ERC-4626 drain.
-
-### anyquote — the ~2,700 curves nobody indexes
-
-[`anyquote.fun`](https://anyquote.fun)
-
-Every Meteora DBC bonding curve is priced in some quote mint. Of ~459,000 `PoolConfig`
-accounts on mainnet, ~456,000 quote in SOL, USDC, or JUP. anyquote is a launchpad and
-explorer for the rest — curves denominated in anything else. Discover, launch, trade,
-and claim fees against an exotic quote, all from live on-chain state.
-
-### openzoo, everywhere else
-
-[iOS](https://github.com/staccDOTsol/openzoo-ios) · [Android](https://github.com/staccDOTsol/openzoo-android) · [Solana Seeker](https://github.com/staccDOTsol/openzoo-seeker) · [Play Solana PSG1](https://github.com/staccDOTsol/openzoo-psg1) · [Omarchy plugin](https://github.com/staccDOTsol/omarchy-openzoo-plugin)
-
-Same gateway, five front doors — including one that indexes your own machine and
-answers questions about it locally.
-
-### ttfx
-
-[ttfx](https://github.com/staccDOTsol/ttfx) — terminal text effects as a single static
-binary. A parity-checked port, which mostly meant discovering how many ways there are
-to emit ANSI that *looks* right and renders wrong.
+**Headliner (1 click, zero signup, live AI):** **[https://aichat.fyi](https://aichat.fyi)**  
+**Run locally (`$0`):** `curl -fsSL https://aichat.fyi/run.sh | sh`  
+**No Flowers (`NOFLOWERS`) Discovery Hub (`to <-> from`):** **[https://noflowers.fyi](https://noflowers.fyi)** *(100% upfront: plain immutable ERC-20 onramp marketing funnel on Montra/Elysium. Not equity, not a 1:1 QWC bridge, not governance, not a roadmap. Every tool below works free or for clean fiat/USDC/HYPE without holding a token.)*
 
 ---
 
-**Currently:** making retrieval cheap enough that context windows stop being the
-constraint, and micropayments boring enough that nobody notices they're paying.
+### Living Index of Active Ships, POCs & WIPs
 
-<sub>Also at <a href="https://github.com/accruedotfund">@accruedotfund</a>.</sub>
+Every daily ship, prototype, and experiment links bidirectionally (`to <-> from`) with **[noflowers.fyi](https://noflowers.fyi)** instead of fragmenting across separate tokens. Maturity is badged honestly.
+
+| Surface | Status | What Is Actually Live Today | Link |
+|---|---|---|---|
+| **`aichat.fyi`** | `LIVE` | Living-obsidian minimal UI (`Qwen4-35B` live WS worker), Buzz v1.0.11 plugin (`/buzz`), L402 metered turns, `$0` local `run.sh` | [aichat.fyi](https://aichat.fyi) |
+| **No Flowers (`NOFLOWERS`) Hub** | `LIVE` | Condensed launch kit, full longform whitepaper, raw `/whitepaper.md` & `/pitch.md`, bidirectional Living Index | [noflowers.fyi](https://noflowers.fyi) |
+| **Open Weights (`staccs` on HF)** | `LIVE` | `92` public models totaling **`75,946` 30-day downloads** (`DeepSeek-V4.1-Flash` `31.8k+`, Apple-notarized `Inkling` `17k+`), zero-disk `<60s` HF baker, 4 interactive Spaces | [huggingface.co/staccs](https://huggingface.co/staccs) |
+| **Formal Verification (`Lean 4` & `Leanify/1`)** | `LIVE` | **`459` compiling 0-sorry Lean 4.36.0 theorems** (`S = []`) + public Lean repos (`blackrock-audit-lean`, `cascades-lean`, `commits-not-compass`) + `242`-tensor RV32/Lean 4 `nanoda` resident warrant shard | [Leanify-1-Kernel](https://huggingface.co/staccs/Leanify-1-Kernel) · [blackrock-audit-lean](https://github.com/staccDOTsol/blackrock-audit-lean) |
+| **Qwencoin L1 (`QWork/1`) & 12 Rails** | `POC` / `LIVE` | Bitcoin Inquisition v29.4 L1 (`height 17,035`, `11,480` inscriptions, `5,237` posts), `252`-tensor weight-resident SHA-256 circuits, `12` live PTLC/DLC/warrant rails, `sdk/qwfork` (`109/109` tests), dated futures (`BTC-USD-261225`, `XAU-USD-261225`) | [aichat.fyi/rails](https://aichat.fyi/rails) · [qwencoin](https://github.com/staccDOTsol/qwencoin) |
+| **2020 Perps & Dated-Futures Receipts** | `LIVE` | Aug 19, 2020 (HackerNoon) & Dec 2020 (*Oddball Pirate*) research on DeFi perps, funding harvesting, and dated-future cash-and-carry (published pre-Raydium and pre-Starknet) | [jare.cloud archive](https://staccdotsol.github.io/dunncreativess.github.io/) · [noflowers.fyi/whitepaper](https://noflowers.fyi/whitepaper) |
+| **`openzoo` Multi-IDE Gateway & Audit** | `LIVE` / `POC` | Zero-KYC pay-per-call AI proxy (`npx openzoo`, 6 IDE plugins) + live public static audit mirror | [openzoo](https://github.com/staccDOTsol/openzoo) · [openzoo-audit](https://staccdotsol.github.io/openzoo-audit/) |
+| **EVM Uniswap v4 Hooks & Forensics** | `LIVE` / `POC` | Modular Uniswap v4 Hook Blocks (`hookr.fun`), trap-pool forensics (`59-65` predatory pools documented in `the-book`), and `StaccLadder v2` EVM v4 hook | [hookr.fun](https://hookr.fun) · [the-book](https://github.com/staccDOTsol/the-book) · [stacc-ladder](https://github.com/staccDOTsol/stacc-ladder) |
+| **Local AI & Privacy Apps (`GVON`, `Zero`, `QED`)** | `POC` / `WIP` | Local Apple Metal X reply-spam nullifier (`good-vibes-only`), offline private AI runtime (`zero`), and local live copilot (`QED-public`) | [good-vibes-only](https://github.com/staccDOTsol/good-vibes-only) · [zero](https://github.com/staccDOTsol/zero) · [QED-public](https://github.com/staccDOTsol/QED-public) |
+
+---
+
+### Firewalled Commercial Engineering (`100%` Decoupled From Any Token)
+
+Available for fixed-scope, upfront-paid engineering engagements via **[hf.co/spaces/staccs/work](https://huggingface.co/spaces/staccs/work)** (clean fiat, USDC, or HYPE invoicing; zero token requirements or equity claims):
+
+- **MoE Quantization & Signed Local Runtimes:** VRAM compression (`leCore` GGUF/MLX), zero-disk HF pipelines, and Apple-notarized macOS/Windows local apps.
+- **Lean 4 Formal Verification & Systems/Consensus Security Audits:** Targeted strictly at **willing, paying ecosystems** (Hyperliquid, HyperEVM, Elysium, EVM DeFi, Bitcoin, and AI infrastructure), backed by cryptographic BTC/QWC prior-art timestamping (`Blackline Notary`).
+- **Verifiable Inference & Proof-Gated Agent Stacks:** `p4i/v3`, `Leanify/1` warrant shards, and non-custodial L402/x402/`ElysiumSpillman` metered rails.
+
+---
+
+*Honest bounds: `aichat.fyi` runs 1 hosted WS worker (`Qwen4-35B`); Qwencoin L1 is a small beta network (`4-8` peers); [`birth-image`](https://staccdotsol.github.io/birth-image-runtime/) reports `tdx_verified=False`. Verify code and contracts yourself.*
+
+<sub>Profiles & org: <a href="https://x.com/STACCoverflow">@STACCoverflow</a> · <a href="https://huggingface.co/spaces/staccs/work">staccs/work</a> · Also at <a href="https://github.com/accruedotfund">@accruedotfund</a>.</sub>
