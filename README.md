@@ -10,6 +10,17 @@ Six years shipping working proofs across local open-weight AI, formal verificati
 
 ---
 
+### Live On-Chain Discovery Funnel (`No Flowers` / `NOFLOWERS` on Elysium `99901`)
+
+- **Hub & Whitepaper:** https://noflowers.fyi
+- **Montra Market (`HYPE` pair, 2% locked split):** https://montramarkets.xyz/token/0xf761f24d99df4717de6ba8d5543b39440a6b726b
+- **Token Contract (plain immutable ERC-20):** `0xF761f24d99Df4717DE6ba8d5543b39440a6B726b`
+- **Uniswap v4 Pool ID:** `0x81ae299992e05c5b44906d1b10261b42ab462bf9926be3d243849f6e84233d9c`
+- **Locked `FeeSplitter` (40% Holders / 30% Open R&D+GPUs / 30% Ops):** `0xe5fd98490ec40554c533b2c6a83dbe1f031f9c65`
+- *Upfront: onramp discovery funnel only. No equity, no governance, no 1:1 QWC bridge, no roadmap.*
+
+---
+
 ### Living Index of Active Ships, POCs & WIPs
 
 Every daily ship, prototype, and experiment links bidirectionally (`to <-> from`) with **[noflowers.fyi](https://noflowers.fyi)** instead of fragmenting across separate tokens. Maturity is badged honestly.
