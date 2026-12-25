@@ -1,60 +1,50 @@
-<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio — Night Shift 24/7. Listen live." width="100%"></a>
+<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio" width="100%"></a>
 
-▶ **[Listen live — FullStacc Radio 24/7](https://fullstacc.fun)** · [Embed the player](https://fullstacc.fun/embed) · [Stream URL](https://fullstacc.fun/stream)
+[FullStacc Radio](https://fullstacc.fun) · [@STACCoverflow](https://x.com/STACCoverflow) · [Hugging Face](https://huggingface.co/staccs) · [Engineering engagements](https://huggingface.co/spaces/staccs/work)
 
----
+# Jarett Dunn / stacc
 
-### Jarett Dunn (`@STACCoverflow`)
+Independent engineering across open-weight inference, formal verification, cryptographic receipts, economic coordination, and on-chain market infrastructure.
 
-> *"I am abandoning my contempt prior to investigation. We are now investigating."*
+## April–December 2026: the cadence
 
-Six years shipping working proofs across local open-weight AI, formal verification (Lean 4), Bitcoin-derived cryptographic rails, and DeFi market structure.
+**[A source-indexed portfolio and capability audit](https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6)** compares the work against the stated needs and risks of the [2026 U.S. cyber strategy](https://media.defense.gov/2026/Dec/24/2004050210/-1/-1/1/2026-CYBER-STRATEGY-UNCLASSIFIED-SUMMARY.PDF). The important question is what was implemented, measured, and checkable before the memo or publication, not who claims the grandest vision.
 
-**Headliner (1 click, zero signup, live AI):** **[https://aichat.fyi](https://aichat.fyi)**  
-**Run locally (`$0`):** `curl -fsSL https://aichat.fyi/run.sh | sh`  
-**No Flowers (`NOFLOWERS`) Discovery Hub (`to <-> from`):** **[https://noflowers.fyi](https://noflowers.fyi)** *(100% upfront: plain immutable ERC-20 onramp marketing funnel on Montra/Elysium. Not equity, not a 1:1 QWC bridge, not governance, not a roadmap. Every tool below works free or for clean fiat/USDC/HYPE without holding a token.)*
+| Public audit snapshot, 25 Dec 2026 | Coverage |
+|---|---:|
+| Public repositories across two personal accounts | 1,066 |
+| Created since April 1 (GitHub nonfork/fork flags) | 424 (90 / 334) |
+| Additional linked account, created since April | 9 (4 / 5) |
+| Prior public Gists / byte-verified files | 86 / 123 |
+| Pinned Hugging Face artifacts | 132 |
+| HF reported model downloads, preceding 30 days | 211,352 |
+| Scoped capability families / ordered capability pairs | 105 / 11,025 |
 
----
+Repository creation is not shipment; fork flags are not originality judgments; downloads are not users; pairs are not independent accomplishments. The audit explicitly separates measurements, author-reported results, independently checked receipts, source-only designs and gaps.
 
-### Live On-Chain Discovery Funnel (`No Flowers` / `NOFLOWERS` on Elysium `99901`)
+## Selected evidence
 
-- **Hub & Whitepaper:** https://noflowers.fyi
-- **Montra Market (`HYPE` pair, 2% locked split):** https://montramarkets.xyz/token/0xf761f24d99df4717de6ba8d5543b39440a6b726b
-- **Token Contract (plain immutable ERC-20):** `0xF761f24d99Df4717DE6ba8d5543b39440a6B726b`
-- **Uniswap v4 Pool ID:** `0x81ae299992e05c5b44906d1b10261b42ab462bf9926be3d243849f6e84233d9c`
-- **Locked `FeeSplitter` (40% Holders / 30% Open R&D+GPUs / 30% Ops):** `0xe5fd98490ec40554c533b2c6a83dbe1f031f9c65`
-- *Upfront: onramp discovery funnel only. No equity, no governance, no 1:1 QWC bridge, no roadmap.*
+| Work | Dated, scoped result |
+|---|---|
+| **[leCore / leOS](https://github.com/AnOversizedMooseWithSocks/leCore)** | [Measured retrieval and memory](https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6#file-lecore-measured-evidence-openai-md): exact vector-retrieval benchmark at one million vectors, 34.8 ms; judged swarm 425/480 solved with fewer judge calls. Not a markdown-file speed comparison. |
+| **[TTFX / OpenZoo](https://github.com/staccDOTsol/ttfx-zoo)** | Five provider-billing ledgers, 396 asks independently re-summed; author-reported 37/37 compile-and-render effects per port while retrieving from a 396k-token reference. Credit upstream ttfx authors. |
+| **[HoloIO](https://github.com/staccDOTsol/holoio) / [Leanify](https://huggingface.co/staccs/Leanify-1-Kernel)** | Bounded, exact deterministic vectors and cross-runtime conformance; reported three-node interwire and restart results; public transport and distribution artifacts. Not a claim of arbitrary-output attestation. |
+| **[Birth-image agent](https://github.com/staccDOTsol/birth-image-agent) / [runtime](https://github.com/staccDOTsol/birth-image-runtime)** | [Dated provenance](https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6#file-birth-image-history-openai-md) includes agent-funded purchases, paid renewals, multigenerational lineage, inherited learned state and failed attempts. No assumption of indefinite autonomous operation. |
+| **[DeepSeek HIP runtime](https://huggingface.co/staccs/ds4-winhip) / [TensorFold](https://huggingface.co/staccs/ds41-tensorfold-amd)** | Historical reported 40/40 layers resident on commodity accelerator hardware; runtime benchmarks and raw quality tradeoffs, including regressions. Credit upstream ds4 and model authors. |
+| **[Qwencoin](https://github.com/staccDOTsol/qwencoin)** | Deterministic weight-circuit measurements and [December 6 historical public index](https://huggingface.co/staccs/qwencoin/blob/5bb01763343e09ababf621291176b1051ff36303/RECEIPTS.md): 5,232 posts and 2,738 checked attestations reported. No independent-operator or current uptime claim. |
+| **[Protection](https://github.com/staccDOTsol/qwen4-protection-sane)** | Scoped permission-drift repair timing and independently verified signed public release manifest. Not general intrusion defense or universal model protection. |
+| **[HoloSol](https://holosol.xyz/docs) / [FTL](https://github.com/staccDOTsol/ftl)** | Public inference catalog, quote and RPC interfaces, metering, DEX data and interoperability; execution and payment receipts are assessed separately. |
+| **[LP Zap](https://github.com/staccDOTsol/lp-zap) / [toro-protocol](https://github.com/staccDOTsol/toro-protocol) / [Launch Composer](https://github.com/staccDOTsol/launch-composer)** | Independently fetched finalized historical transactions; additional operator-reported lifecycle and media workflow receipts. Not an investment recommendation or customer-adoption claim. |
+| **[Composer-rescue](https://github.com/staccDOTsol/the-composer-rescue) / [document archive analysis](https://gist.github.com/staccDOTsol/c8d2c9be19b3cdf65a8859bd30ff22bd)** | Large-scale documented interface analysis; separate independently hash-verified corpus of 459 documents, 3,831 pages and 4,491 graded activity rows. No inference of wrongdoing from corpus counts. Credit upstream dataset authors. |
 
----
+## Why these lines connect
 
-### Living Index of Active Ships, POCs & WIPs
+Memory, deterministic verification, portable provenance, metered inference, coordination and interfaces can compose into accountable systems. The intended product direction is modular, but a compositional hypothesis is not an accepted end-to-end product. The matrix makes that distinction explicit, alongside failures and missing evidence.
 
-Every daily ship, prototype, and experiment links bidirectionally (`to <-> from`) with **[noflowers.fyi](https://noflowers.fyi)** instead of fragmenting across separate tokens. Maturity is badged honestly.
+**Read the audit:** [prose](https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6#file-01_prose_openai-md) · [capability cube](https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6#file-capability-cube-openai-md) · [pairwise assessment](https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6#file-capability-pairs-openai-md) · [source coverage](https://gist.github.com/staccDOTsol/6bc859e24401e5973961f4e51ff5cbc6#file-archive-research-and-coverage-openai-md).
 
-| Surface | Status | What Is Actually Live Today | Link |
-|---|---|---|---|
-| **`aichat.fyi`** | `LIVE` | Living-obsidian minimal UI (`Qwen4-35B` live WS worker), Buzz v1.0.11 plugin (`/buzz`), L402 metered turns, `$0` local `run.sh` | [aichat.fyi](https://aichat.fyi) |
-| **No Flowers (`NOFLOWERS`) Hub** | `LIVE` | Condensed launch kit, full longform whitepaper, raw `/whitepaper.md` & `/pitch.md`, bidirectional Living Index | [noflowers.fyi](https://noflowers.fyi) |
-| **Open Weights (`staccs` on HF)** | `LIVE` | `92` public models totaling **`75,946` 30-day downloads** (`DeepSeek-V4.1-Flash` `31.8k+`, Apple-notarized `Inkling` `17k+`), zero-disk `<60s` HF baker, 4 interactive Spaces | [huggingface.co/staccs](https://huggingface.co/staccs) |
-| **Formal Verification (`Lean 4` & `Leanify/1`)** | `LIVE` | **`459` compiling 0-sorry Lean 4.36.0 theorems** (`S = []`) + public Lean repos (`blackrock-audit-lean`, `cascades-lean`, `commits-not-compass`) + `242`-tensor RV32/Lean 4 `nanoda` resident warrant shard | [Leanify-1-Kernel](https://huggingface.co/staccs/Leanify-1-Kernel) · [blackrock-audit-lean](https://github.com/staccDOTsol/blackrock-audit-lean) |
-| **Qwencoin L1 (`QWork/1`) & 12 Rails** | `POC` / `LIVE` | Bitcoin Inquisition v29.4 L1 (`height 17,035`, `11,480` inscriptions, `5,237` posts), `252`-tensor weight-resident SHA-256 circuits, `12` live PTLC/DLC/warrant rails, `sdk/qwfork` (`109/109` tests), dated futures (`BTC-USD-261225`, `XAU-USD-261225`) | [aichat.fyi/rails](https://aichat.fyi/rails) · [qwencoin](https://github.com/staccDOTsol/qwencoin) |
-| **2020 Perps & Dated-Futures Receipts** | `LIVE` | Aug 19, 2020 (HackerNoon) & Dec 2020 (*Oddball Pirate*) research on DeFi perps, funding harvesting, and dated-future cash-and-carry (published pre-Raydium and pre-Starknet) | [jare.cloud archive](https://staccdotsol.github.io/dunncreativess.github.io/) · [noflowers.fyi/whitepaper](https://noflowers.fyi/whitepaper) |
-| **`openzoo` Multi-IDE Gateway & Audit** | `LIVE` / `POC` | Zero-KYC pay-per-call AI proxy (`npx openzoo`, 6 IDE plugins) + live public static audit mirror | [openzoo](https://github.com/staccDOTsol/openzoo) · [openzoo-audit](https://staccdotsol.github.io/openzoo-audit/) |
-| **EVM Uniswap v4 Hooks & Forensics** | `LIVE` / `POC` | Modular Uniswap v4 Hook Blocks (`hookr.fun`), trap-pool forensics (`59-65` predatory pools documented in `the-book`), and `StaccLadder v2` EVM v4 hook | [hookr.fun](https://hookr.fun) · [the-book](https://github.com/staccDOTsol/the-book) · [stacc-ladder](https://github.com/staccDOTsol/stacc-ladder) |
-| **Local AI & Privacy Apps (`GVON`, `Zero`, `QED`)** | `POC` / `WIP` | Local Apple Metal X reply-spam nullifier (`good-vibes-only`), offline private AI runtime (`zero`), and local live copilot (`QED-public`) | [good-vibes-only](https://github.com/staccDOTsol/good-vibes-only) · [zero](https://github.com/staccDOTsol/zero) · [QED-public](https://github.com/staccDOTsol/QED-public) |
-
----
-
-### Firewalled Commercial Engineering (`100%` Decoupled From Any Token)
-
-Available for fixed-scope, upfront-paid engineering engagements via **[hf.co/spaces/staccs/work](https://huggingface.co/spaces/staccs/work)** (clean fiat, USDC, or HYPE invoicing; zero token requirements or equity claims):
-
-- **MoE Quantization & Signed Local Runtimes:** VRAM compression (`leCore` GGUF/MLX), zero-disk HF pipelines, and Apple-notarized macOS/Windows local apps.
-- **Lean 4 Formal Verification & Systems/Consensus Security Audits:** Targeted strictly at **willing, paying ecosystems** (Hyperliquid, HyperEVM, Elysium, EVM DeFi, Bitcoin, and AI infrastructure), backed by cryptographic BTC/QWC prior-art timestamping (`Blackline Notary`).
-- **Verifiable Inference & Proof-Gated Agent Stacks:** `p4i/v3`, `Leanify/1` warrant shards, and non-custodial L402/x402/`ElysiumSpillman` metered rails.
+This is a civilian engineering portfolio, not a claim of military deployment, privileged government knowledge, or immunity to oversight. Current availability and production acceptance are separately measured. Public-source coverage is broad but still incomplete, especially local-only work.
 
 ---
 
-*Honest bounds: `aichat.fyi` runs 1 hosted WS worker (`Qwen4-35B`); Qwencoin L1 is a small beta network (`4-8` peers); [`birth-image`](https://staccdotsol.github.io/birth-image-runtime/) reports `tdx_verified=False`. Verify code and contracts yourself.*
-
-<sub>Profiles & org: <a href="https://x.com/STACCoverflow">@STACCoverflow</a> · <a href="https://huggingface.co/spaces/staccs/work">staccs/work</a> · Also at <a href="https://github.com/accruedotfund">@accruedotfund</a>.</sub>
+**Earlier work:** [previous profile and project index (archived revision)](https://github.com/staccDOTsol/staccDOTsol/blob/581fed59e2ea6ba8e3c1476927782b2f2f7c2e46/README.md) · [leCore and leOS org](https://github.com/AnOversizedMooseWithSocks) · [accruedotfund](https://github.com/accruedotfund) · [Hugging Face work/contact](https://huggingface.co/spaces/staccs/work)
