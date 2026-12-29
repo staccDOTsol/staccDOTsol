@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 <a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio" width="100%"></a>
 
 [FullStacc Radio](https://fullstacc.fun) · [@STACCoverflow](https://x.com/STACCoverflow) · [Hugging Face](https://huggingface.co/staccs) · [Engineering engagements](https://huggingface.co/spaces/staccs/work)
